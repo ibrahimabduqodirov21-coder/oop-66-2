@@ -68,4 +68,4 @@ class D(C, B):
 
 test_obj = D()
 
-print(D.__mro__)
+print(D.__mro__) 
