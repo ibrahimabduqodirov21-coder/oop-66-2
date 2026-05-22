@@ -45,3 +45,4 @@ def delete_product(id):
     connect.commit()
     print(f"Product deleted successfully")
 #delete_product(2)
+
